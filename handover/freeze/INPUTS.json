@@ -1,0 +1,1170 @@
+{
+  "cpp": {
+    "binaries": {
+      "kit/kernel/link_recovery/worker": {
+        "builds": [
+          {
+            "bytes": 99368,
+            "exit": 0,
+            "sha256": "71a66ccc953392c91fea0efb5d28e1a1e61a7f40f936732789786271bec82ee0"
+          },
+          {
+            "bytes": 99368,
+            "exit": 0,
+            "sha256": "71a66ccc953392c91fea0efb5d28e1a1e61a7f40f936732789786271bec82ee0"
+          }
+        ],
+        "matches_shipped": false,
+        "same_build_bytes_by_sha256": true,
+        "shipped_sha256": "e4f21b6e29583e3280de27631fd9813d2e2546faf7be710d29836942e126984e",
+        "source": "kit/kernel/link_recovery/worker.cpp",
+        "source_sha256": "ff39a936de62b46b98d42b613dc685abc67eee6da77ba96a8794480476bccb08"
+      },
+      "kit/kernel/link_stream/native": {
+        "builds": [
+          {
+            "bytes": 81584,
+            "exit": 0,
+            "sha256": "ea5475420e8dcbd33d3f7dbb7fe9a5df74cbf96d19670ec26824d86b759bfe43"
+          },
+          {
+            "bytes": 81584,
+            "exit": 0,
+            "sha256": "ea5475420e8dcbd33d3f7dbb7fe9a5df74cbf96d19670ec26824d86b759bfe43"
+          }
+        ],
+        "matches_shipped": false,
+        "same_build_bytes_by_sha256": true,
+        "shipped_sha256": "f9fc07284bfa28b647eff23939f20f57266496bbec6088de188b76b8dce2550b",
+        "source": "kit/kernel/link_stream/native.cpp",
+        "source_sha256": "f3850b9cb2721d437e9d81810b9b69ca4e360ca7e7d7f1b06b82e70376cdd88c"
+      },
+      "kit/kernel/retained4V/native/emitter_service": {
+        "builds": [
+          {
+            "bytes": 81248,
+            "exit": 0,
+            "sha256": "eff083b3fcbb1d2438f8d5c0e50337a1161721b7ded8fbd4888a06ce395dabdf"
+          },
+          {
+            "bytes": 81248,
+            "exit": 0,
+            "sha256": "eff083b3fcbb1d2438f8d5c0e50337a1161721b7ded8fbd4888a06ce395dabdf"
+          }
+        ],
+        "matches_shipped": false,
+        "same_build_bytes_by_sha256": true,
+        "shipped_sha256": "74ca71195028dbcfc3c34a4f708c98f355d0271746e2acb9d1a6325bb32b2026",
+        "source": "kit/kernel/retained4V/native/emitter_service.cpp",
+        "source_sha256": "a72c39497869686015f0c180fd06a42ec6e229e4de6213195cdd604e0d7efb11"
+      },
+      "kit/kernel/retained4V/native/validator_service": {
+        "builds": [
+          {
+            "bytes": 116568,
+            "exit": 0,
+            "sha256": "98f53421a0a7c4c6b6f90f93fadc08b053a0d33ef5cd6af3d4efd2373e2330ac"
+          },
+          {
+            "bytes": 116568,
+            "exit": 0,
+            "sha256": "98f53421a0a7c4c6b6f90f93fadc08b053a0d33ef5cd6af3d4efd2373e2330ac"
+          }
+        ],
+        "matches_shipped": false,
+        "same_build_bytes_by_sha256": true,
+        "shipped_sha256": "6c8158766af8d2813dab5f5b497716b1ce3d5e525611ff680e80ab391140763f",
+        "source": "kit/kernel/retained4V/native/validator_service.cpp",
+        "source_sha256": "76d6785bf8646ad2f3714877f3654336e990890240a4e40de73648cc18136bb1"
+      }
+    },
+    "cargo_on_PATH": null,
+    "compiler": "x86_64-linux-gnu-g++-14 (Debian 14.2.0-19) 14.2.0",
+    "compiler_executable_sha256": "6b3696e4dcb85e1c949c732a02befa50e3983ecf94ce7e8e58d9d503b954b79d",
+    "flags": [
+      "-O3",
+      "-std=c++17",
+      "-Wno-deprecated-declarations",
+      "<source>",
+      "-lcrypto",
+      "-o",
+      "<out>"
+    ],
+    "linker": "GNU ld (GNU Binutils for Debian) 2.44",
+    "openssl": "OpenSSL 3.5.7 9 Jun 2026 (Library: OpenSSL 3.5.7 9 Jun 2026)",
+    "rustc_on_PATH": null
+  },
+  "fixture_files": {
+    "contract.json": {
+      "bytes": 371,
+      "mode": "0644",
+      "sha256": "b9fc1db8626426dfe87525dcac1fa5dd54cf0050a90efdd3591252c8195d463c"
+    },
+    "descriptor.txt": {
+      "bytes": 58,
+      "mode": "0644",
+      "sha256": "d61838cac2f108992b3182ec117fbdbe76b9eef6d6f8d30e63a452950feb703a"
+    },
+    "manifest.json": {
+      "bytes": 13891,
+      "mode": "0644",
+      "sha256": "7f06c2c3281fbfaf378bd662c02a6a9d2bc2afd0d4045453cd84ead1511526c5"
+    },
+    "materials/053f5fb668daa66c2bf817e9e2c55588390c2ead78fca1d48d6442d3e7453a5b": {
+      "bytes": 138,
+      "mode": "0644",
+      "sha256": "053f5fb668daa66c2bf817e9e2c55588390c2ead78fca1d48d6442d3e7453a5b"
+    },
+    "materials/0c48fac7cf960c2a2d37563273f47371d2de8fce9898ab26194a18aa29dd8156": {
+      "bytes": 344,
+      "mode": "0644",
+      "sha256": "0c48fac7cf960c2a2d37563273f47371d2de8fce9898ab26194a18aa29dd8156"
+    },
+    "materials/0f81445c3229bf6faf47dedb7ac2228a8b37d4a471b835e9aae1cc5abb733eca": {
+      "bytes": 5948,
+      "mode": "0644",
+      "sha256": "0f81445c3229bf6faf47dedb7ac2228a8b37d4a471b835e9aae1cc5abb733eca"
+    },
+    "materials/133073cf5adee3a4145d0fe67c0ce6dba7cfa6d301739bee5653879bfd5e648c": {
+      "bytes": 205,
+      "mode": "0644",
+      "sha256": "133073cf5adee3a4145d0fe67c0ce6dba7cfa6d301739bee5653879bfd5e648c"
+    },
+    "materials/13375890e451a5a127f2a7e020f2cc97ec28c6cbe4434d7eca01ec7e93d9429e": {
+      "bytes": 211,
+      "mode": "0644",
+      "sha256": "13375890e451a5a127f2a7e020f2cc97ec28c6cbe4434d7eca01ec7e93d9429e"
+    },
+    "materials/1c0186bf32097e2fbe44c3f2c525a51afcab2ce7f1edfea149779291ff4232f8": {
+      "bytes": 213,
+      "mode": "0644",
+      "sha256": "1c0186bf32097e2fbe44c3f2c525a51afcab2ce7f1edfea149779291ff4232f8"
+    },
+    "materials/25b0e2fc24874eb293ecc97b7f9067b7130cfa848865932653a55d896df7f33b": {
+      "bytes": 2246,
+      "mode": "0644",
+      "sha256": "25b0e2fc24874eb293ecc97b7f9067b7130cfa848865932653a55d896df7f33b"
+    },
+    "materials/2a7308d20064ce053751d845a72ad7ae66833404c837ffc517cd2fb30560605b": {
+      "bytes": 191859,
+      "mode": "0644",
+      "sha256": "2a7308d20064ce053751d845a72ad7ae66833404c837ffc517cd2fb30560605b"
+    },
+    "materials/3b97b2b6d76adbd532826e389d32eaeb33429163be4ed8bbe96961e3954b4cbc": {
+      "bytes": 139,
+      "mode": "0644",
+      "sha256": "3b97b2b6d76adbd532826e389d32eaeb33429163be4ed8bbe96961e3954b4cbc"
+    },
+    "materials/42b318f9a6e5868e9c17ce93fff430351cf7fdf4629f557455599e7d9067e162": {
+      "bytes": 224,
+      "mode": "0644",
+      "sha256": "42b318f9a6e5868e9c17ce93fff430351cf7fdf4629f557455599e7d9067e162"
+    },
+    "materials/465c325e10e276f723fbc464a7cb8cee33a1592f3375ae80986d85e398a8fe7d": {
+      "bytes": 320,
+      "mode": "0644",
+      "sha256": "465c325e10e276f723fbc464a7cb8cee33a1592f3375ae80986d85e398a8fe7d"
+    },
+    "materials/4d73d35e738c78f428c6a2b7cd0a8947fe7b5cb17347ef0e435ac37f787028f5": {
+      "bytes": 149,
+      "mode": "0644",
+      "sha256": "4d73d35e738c78f428c6a2b7cd0a8947fe7b5cb17347ef0e435ac37f787028f5"
+    },
+    "materials/5055fa4607d0ec168ce6214d9cbdf4a521dca46c7887520041ed1fe52af134dd": {
+      "bytes": 340,
+      "mode": "0644",
+      "sha256": "5055fa4607d0ec168ce6214d9cbdf4a521dca46c7887520041ed1fe52af134dd"
+    },
+    "materials/55923b925d4aba1283805551769bddd1183457f1b9b1852ac4d8c750dbb25fa7": {
+      "bytes": 439,
+      "mode": "0644",
+      "sha256": "55923b925d4aba1283805551769bddd1183457f1b9b1852ac4d8c750dbb25fa7"
+    },
+    "materials/5a7ea0abb9f68a818e4995c7c451fd612ced569c464f0e49ccfde0a518dd3626": {
+      "bytes": 2245,
+      "mode": "0644",
+      "sha256": "5a7ea0abb9f68a818e4995c7c451fd612ced569c464f0e49ccfde0a518dd3626"
+    },
+    "materials/5b6a489927cf2248c53ef04a105fea6ac5dd33e8cddc889c1467d1c8829c887a": {
+      "bytes": 210,
+      "mode": "0644",
+      "sha256": "5b6a489927cf2248c53ef04a105fea6ac5dd33e8cddc889c1467d1c8829c887a"
+    },
+    "materials/6498f47e616871173be7980f68b514a332a00b3e42241c36d915e6028952d80d": {
+      "bytes": 185,
+      "mode": "0644",
+      "sha256": "6498f47e616871173be7980f68b514a332a00b3e42241c36d915e6028952d80d"
+    },
+    "materials/679babca9192fae47116a4251575bd86bebd38e3f9383083b424c87f2d673a3e": {
+      "bytes": 192423,
+      "mode": "0644",
+      "sha256": "679babca9192fae47116a4251575bd86bebd38e3f9383083b424c87f2d673a3e"
+    },
+    "materials/6852205088ae39c04b3d5922e5163b0af4abf57a7e2849fe21840d96bac5116e": {
+      "bytes": 320,
+      "mode": "0644",
+      "sha256": "6852205088ae39c04b3d5922e5163b0af4abf57a7e2849fe21840d96bac5116e"
+    },
+    "materials/73450d4bcf877ab082b1446cbf88c7484f278c150dafcfd44d6f6f17d5add369": {
+      "bytes": 209,
+      "mode": "0644",
+      "sha256": "73450d4bcf877ab082b1446cbf88c7484f278c150dafcfd44d6f6f17d5add369"
+    },
+    "materials/74e8d66a7d8ee2bb2ec130d953d99d0be0e92e6f3af1bfa1bb1f24b524017e21": {
+      "bytes": 203,
+      "mode": "0644",
+      "sha256": "74e8d66a7d8ee2bb2ec130d953d99d0be0e92e6f3af1bfa1bb1f24b524017e21"
+    },
+    "materials/79061df67de9584ff3e3c36b61d23a9ae4a68a073d12a1a0d6ca8d29748d0737": {
+      "bytes": 341,
+      "mode": "0644",
+      "sha256": "79061df67de9584ff3e3c36b61d23a9ae4a68a073d12a1a0d6ca8d29748d0737"
+    },
+    "materials/7ee632f3722219a5b6ebe36883233dce5dc89a55f9c9759fbdb7b90c453f6bfb": {
+      "bytes": 208,
+      "mode": "0644",
+      "sha256": "7ee632f3722219a5b6ebe36883233dce5dc89a55f9c9759fbdb7b90c453f6bfb"
+    },
+    "materials/9371bafb8d5df1c2472b90a7a32333d069dc9a5f9f7a9d22262624bdf025464d": {
+      "bytes": 320,
+      "mode": "0644",
+      "sha256": "9371bafb8d5df1c2472b90a7a32333d069dc9a5f9f7a9d22262624bdf025464d"
+    },
+    "materials/96d58e78b8cf21c1a438fb9ea6e57adbb4d13c3c2813a087614b3bde236b6b92": {
+      "bytes": 103,
+      "mode": "0644",
+      "sha256": "96d58e78b8cf21c1a438fb9ea6e57adbb4d13c3c2813a087614b3bde236b6b92"
+    },
+    "materials/986d2c5835b4e2a37f698ec034546f39afcfadfff382719c4f78a7aa73833a00": {
+      "bytes": 101,
+      "mode": "0644",
+      "sha256": "986d2c5835b4e2a37f698ec034546f39afcfadfff382719c4f78a7aa73833a00"
+    },
+    "materials/a17c96bc13aaf952d30864f265e6f494cf78b11eb3323f67cb4928957ab1fc32": {
+      "bytes": 192235,
+      "mode": "0644",
+      "sha256": "a17c96bc13aaf952d30864f265e6f494cf78b11eb3323f67cb4928957ab1fc32"
+    },
+    "materials/a8667b001f870b9828ffce92915ba80dad3bbb745a1d6fedcf2af3e6834b7ed3": {
+      "bytes": 219,
+      "mode": "0644",
+      "sha256": "a8667b001f870b9828ffce92915ba80dad3bbb745a1d6fedcf2af3e6834b7ed3"
+    },
+    "materials/b1b7abe2d2768d02585ab89ffb31c49688fa379ae0b73a7b806dfbfbe4ca045d": {
+      "bytes": 343,
+      "mode": "0644",
+      "sha256": "b1b7abe2d2768d02585ab89ffb31c49688fa379ae0b73a7b806dfbfbe4ca045d"
+    },
+    "materials/b793b57c0707bd2442d976632718b9c55c5e3ef2ab2b1e4e6cc379067ae7c470": {
+      "bytes": 4381,
+      "mode": "0644",
+      "sha256": "b793b57c0707bd2442d976632718b9c55c5e3ef2ab2b1e4e6cc379067ae7c470"
+    },
+    "materials/bb77e7718f24f11ffc2d729ca08c56a7f7b05aab28fb7e116d669af625d55a23": {
+      "bytes": 123,
+      "mode": "0644",
+      "sha256": "bb77e7718f24f11ffc2d729ca08c56a7f7b05aab28fb7e116d669af625d55a23"
+    },
+    "materials/bfe37140437f3a87c83c1f4d4ac0974330755bb3a501369b267e4277d2708ebe": {
+      "bytes": 439,
+      "mode": "0644",
+      "sha256": "bfe37140437f3a87c83c1f4d4ac0974330755bb3a501369b267e4277d2708ebe"
+    },
+    "materials/c3fa5058c80f7e1018a3192e24dabf511ec48d0043bb2f48de91a8afc69381e6": {
+      "bytes": 439,
+      "mode": "0644",
+      "sha256": "c3fa5058c80f7e1018a3192e24dabf511ec48d0043bb2f48de91a8afc69381e6"
+    },
+    "materials/c6a9b251ac08b440396e25a51ef12db2a2c0e59b8bf0f24832454c2ff0f1ff70": {
+      "bytes": 201,
+      "mode": "0644",
+      "sha256": "c6a9b251ac08b440396e25a51ef12db2a2c0e59b8bf0f24832454c2ff0f1ff70"
+    },
+    "materials/ccf9bce96859c0b276bab2bd47f99e07c8462da8f9bad3c8f27a16a226392482": {
+      "bytes": 342,
+      "mode": "0644",
+      "sha256": "ccf9bce96859c0b276bab2bd47f99e07c8462da8f9bad3c8f27a16a226392482"
+    },
+    "materials/d299db11ef00304b5296475a4dff6832831e79e5b7d129daeaa636e29705d84f": {
+      "bytes": 217,
+      "mode": "0644",
+      "sha256": "d299db11ef00304b5296475a4dff6832831e79e5b7d129daeaa636e29705d84f"
+    },
+    "materials/da49693b99b3c74e6356e882fcc3b753703abff3ea0f45547a34a235210cf3ad": {
+      "bytes": 142,
+      "mode": "0644",
+      "sha256": "da49693b99b3c74e6356e882fcc3b753703abff3ea0f45547a34a235210cf3ad"
+    },
+    "materials/e068fe73dd2f5cbe54eb97d070e0b8375582c527aa0ad58e9a6a30cd4a8e87fe": {
+      "bytes": 339,
+      "mode": "0644",
+      "sha256": "e068fe73dd2f5cbe54eb97d070e0b8375582c527aa0ad58e9a6a30cd4a8e87fe"
+    },
+    "materials/e52b5d3ff687586979ca24ee893ca390df81d0fb9a1e9f54640d1c7f200e6f77": {
+      "bytes": 2243,
+      "mode": "0644",
+      "sha256": "e52b5d3ff687586979ca24ee893ca390df81d0fb9a1e9f54640d1c7f200e6f77"
+    },
+    "materials/e82ffd9e7558c5a2ff43d5aa75a18cdae7c0105678fc538e5fc07240fff975af": {
+      "bytes": 199,
+      "mode": "0644",
+      "sha256": "e82ffd9e7558c5a2ff43d5aa75a18cdae7c0105678fc538e5fc07240fff975af"
+    },
+    "materials/e951c4d7abc1523d79d710c4c35a8a535cc47064a56d5a24069ca05c983e7d04": {
+      "bytes": 207,
+      "mode": "0644",
+      "sha256": "e951c4d7abc1523d79d710c4c35a8a535cc47064a56d5a24069ca05c983e7d04"
+    },
+    "materials/ef5fcaff69de6c1a0d703755a5295b1ed730d4fde2520e1c900ffc3185562e55": {
+      "bytes": 222,
+      "mode": "0644",
+      "sha256": "ef5fcaff69de6c1a0d703755a5295b1ed730d4fde2520e1c900ffc3185562e55"
+    },
+    "model.json": {
+      "bytes": 1713,
+      "mode": "0644",
+      "sha256": "c05da0326448a7e6fc4549fc4faadbbe196cb3680af27dc245efda38a7492fcc"
+    },
+    "pieces/0712633e9b0a8238000c7e91df917c8cd7a01001269add794a7b272127a079d4": {
+      "bytes": 315,
+      "mode": "0644",
+      "sha256": "aa27cc0b67384adb389958d8d0b16834890e62b0ead6b1b7c8ce325a9eb218c6"
+    },
+    "pieces/090519898a795af04143250cccdaa3f213730092426102a256a0b3de688d78ee": {
+      "bytes": 997,
+      "mode": "0644",
+      "sha256": "32f347b4d4a70351d31fb2112095f2ccd42516c1fc6183299a306bc749355716"
+    },
+    "pieces/09a7acf347cd135946682ded3cbbe1087e65938a9695aa82bc9b543149ddc854": {
+      "bytes": 997,
+      "mode": "0644",
+      "sha256": "8e964a66309515e53f6e1865c0fc6ff9c5b1c0d3b3c311c8d1c91e8234aa7449"
+    },
+    "pieces/0ac48623b9ee9dbf6ece905245410a3e9904d04f565cc28ca82ba21d123fe242": {
+      "bytes": 997,
+      "mode": "0644",
+      "sha256": "fcc82c297435a4e0a315f731c3af8c6d55d2b5d877c7f2dac30dd9e574e13f78"
+    },
+    "pieces/0e47b6dcae0db46ca9b2a0c5232014cf3c36380944031207cb8cbaa346d84edf": {
+      "bytes": 315,
+      "mode": "0644",
+      "sha256": "aa27cc0b67384adb389958d8d0b16834890e62b0ead6b1b7c8ce325a9eb218c6"
+    },
+    "pieces/108c60ab09ea5d52729b539cf0af1c4588cfa2aa09581e5529755657abe18361": {
+      "bytes": 584,
+      "mode": "0644",
+      "sha256": "103406e6a44dedafedc84c5f66208e4bc9ab63d909c375480da0303ee735d3f8"
+    },
+    "pieces/189decbd2698d57f863f5d2a4803a4c568d9baeec8b9cbe693cc060213583811": {
+      "bytes": 997,
+      "mode": "0644",
+      "sha256": "41d12a8178ed5d95837c1fa4eb8fe212f10bb9775781493a1c4a215d3330756e"
+    },
+    "pieces/1e7dd383dc144dbb72e9489b9e51f20568d11914372e80c3e9ca1b88937f834a": {
+      "bytes": 775,
+      "mode": "0644",
+      "sha256": "c570b9d963aa7c3cb9c8f217833c5390ddee9c8577c4cc78ca98fcc55d35b16f"
+    },
+    "pieces/1f9fe54ace55fcc10381433d34b056143a41fe91167099baaeff0e2ff2a44a87": {
+      "bytes": 997,
+      "mode": "0644",
+      "sha256": "96b6eb673b245d7ab36d7f6f24d5d18ae3995b82ed8dc180bbbbe43cd9ebc294"
+    },
+    "pieces/235787c4f3a29216928856aef433e74f02beb21a2d3368be000aab680138b7b2": {
+      "bytes": 144,
+      "mode": "0644",
+      "sha256": "de6deb49efb588065c9cdace6379bcf1b5ab7f649b752f58e84075e1665aaabe"
+    },
+    "pieces/2943627554514967c75edea28f4674128987e77e256635c2be3c5e706bfaf628": {
+      "bytes": 997,
+      "mode": "0644",
+      "sha256": "15a246f267b8cb7df533b4733083c6ccccde0adef0a66702fd9267b944af5087"
+    },
+    "pieces/2bd5a8c0ca83da7111af003a1e4c3ac65c867499a8965112ad28e14f1ee7add6": {
+      "bytes": 997,
+      "mode": "0644",
+      "sha256": "a80eef58ccda9c34a5259c247b2bb7519ba728de31fc858bc29e1a7be62d93ca"
+    },
+    "pieces/3020e59749b2b4dabc7a706480fbb87b77ced129699fd06aee127aa818f1295f": {
+      "bytes": 997,
+      "mode": "0644",
+      "sha256": "c765f202dbb70b2202194db536041b86004816ed06515d238075187dbb58e773"
+    },
+    "pieces/3438f6fdb984e6a5de63fe124b465f17f9560a9c7b00021dbfee7ee9b1ed8620": {
+      "bytes": 584,
+      "mode": "0644",
+      "sha256": "103406e6a44dedafedc84c5f66208e4bc9ab63d909c375480da0303ee735d3f8"
+    },
+    "pieces/34da91940f26521a48d4f1ec4bd064ff9408de644fec30969836df0d1a535dda": {
+      "bytes": 997,
+      "mode": "0644",
+      "sha256": "7964abf8745b3d4870cf470d81994be661e555b7fa3788d52335587dcc40cfe7"
+    },
+    "pieces/379806a63b172344900034592fa401cabd117fa93af2d6747c0bcefde5195278": {
+      "bytes": 997,
+      "mode": "0644",
+      "sha256": "31cc418d089744c51314e3ae76a1f50692a42d69a6aea706166be706c7b20e94"
+    },
+    "pieces/3a7ba933faf137bcb8b24881f339e4cc7261eb8bf87546cbc71aba6338b966dc": {
+      "bytes": 997,
+      "mode": "0644",
+      "sha256": "f091b5b783b243e4d16dd600bc71afe8ed555595bf01b74fb846bc481b7b2d31"
+    },
+    "pieces/42222fe098391f8d87e8ec642a632668a8ae1daa4de46a2c2844dd2c6296dcf9": {
+      "bytes": 792,
+      "mode": "0644",
+      "sha256": "a3c39bd678ec8e256b532b63c5700d14f76ee1b86b366619ca30e2467eef614c"
+    },
+    "pieces/47e3fc4660889fc5bbd133a3cd828518ffea0a5fc0da67e903f6b83c17874c54": {
+      "bytes": 780,
+      "mode": "0644",
+      "sha256": "45c10e940bbc3237a96211671b555407705d72af6db953440ab883464738f732"
+    },
+    "pieces/596b66304608e845dd22eb7353e2fb0365bb2f3a61a6849c5aeb6d71b983eab8": {
+      "bytes": 997,
+      "mode": "0644",
+      "sha256": "169b5e635a6f367b30adcae4a97571379ea4ec42b3df1a4bdcc71cd4224eb84f"
+    },
+    "pieces/5a12275b12af87119da233178b97ac6871df14deefdf377eccc7a56823f634d2": {
+      "bytes": 997,
+      "mode": "0644",
+      "sha256": "fbff58ba1ef9ba4b5270dfd7bcce0c23f323798da84a3189f2aeadbbf51620c5"
+    },
+    "pieces/851410811ec5ccdd27d589329942a9dedd0f4c16d5ea8247f65e7e18d7e93920": {
+      "bytes": 997,
+      "mode": "0644",
+      "sha256": "884ba303fb23299174d8c5487c4be63986346576ee6077fb39326c32875e80ec"
+    },
+    "pieces/88f79fce5530dad55fcdc9a499576e41c36263848c8ac1c38a5e2ce8ec5c023d": {
+      "bytes": 144,
+      "mode": "0644",
+      "sha256": "a60a39564926c57482cc8752ba26463b6668399acd6d0a42668807a6c38fb52c"
+    },
+    "pieces/9371cd5260d478330a4b8034f2697ef6d011cd1b65a396b2372f86f1cc5b9c75": {
+      "bytes": 997,
+      "mode": "0644",
+      "sha256": "5a64139a2506b7c8b0bbe79187df3b0cc4cce867acaff280ef338b3384708a8f"
+    },
+    "pieces/a32ea055d1632372df5c5a755ed26e78c1d68356f1579be86e2555fa2beee11f": {
+      "bytes": 997,
+      "mode": "0644",
+      "sha256": "d8382267c9ee362ea7c20ae607e5a36fb6bf0d770c36c6745951763469a762e3"
+    },
+    "pieces/b480dfddc411d4b9760474731a8112f1ee2e8079d35936ae0bc296c744ced981": {
+      "bytes": 997,
+      "mode": "0644",
+      "sha256": "e90b1df46a60f7e5d83bc4abff511e56620d0ef356440d53eee0d379a16ec848"
+    },
+    "pieces/baf8d634b79804dce03b045bf8ba978594e7df6a16da1b11f6f38b5e28734f7e": {
+      "bytes": 584,
+      "mode": "0644",
+      "sha256": "103406e6a44dedafedc84c5f66208e4bc9ab63d909c375480da0303ee735d3f8"
+    },
+    "pieces/bb73a9f8c36b237f705ce0c0ba836a2d2b549644d7c4de07a0a8c2a402a0bb8d": {
+      "bytes": 144,
+      "mode": "0644",
+      "sha256": "6e7f2aeb3dedf44381175436b30df19c2b536181068c6bf00e3018b05a9849d2"
+    },
+    "pieces/c6c62bab8812901512cd9fcbb0798b4529f1ff42101c4a98bde97a7281793abd": {
+      "bytes": 997,
+      "mode": "0644",
+      "sha256": "f2cb020a8bed1bceae5ddc37839b2ae49b0277acb83ab4c81d16f8dc47621049"
+    },
+    "pieces/ce500ef639b8d8446698199b85e62676f0ba178c44cd08d02ee7838e8bd5e5d4": {
+      "bytes": 997,
+      "mode": "0644",
+      "sha256": "52e02e46b6152c9216127c24aa9553f8a829448cff5ea96f8046f9a23d28b74f"
+    },
+    "pieces/d5dfffef4258022cfcd8cc13d9ef59c479d647fe9b96e011f1562318de688fc9": {
+      "bytes": 997,
+      "mode": "0644",
+      "sha256": "fd0dfd3b669baa1990ca1880ef1dd2c1137e4cfbdba6d09c1fd7a1aff1070f72"
+    },
+    "pieces/d88bc558c1c074291e0f6967c64e46b9578e67797dd95425bcdde7b8dd9ec574": {
+      "bytes": 997,
+      "mode": "0644",
+      "sha256": "f2d41c33b9c57c7da36e75a7ee40bc30be8287a990d963d63d392154b3ede1fc"
+    },
+    "pieces/dbea7c93a14b99a109da30680c2b7e476a97e3edb2474fd9b660951e59cdea67": {
+      "bytes": 997,
+      "mode": "0644",
+      "sha256": "3dc4e7f7f142d4710cf176816d4adea31fb62b2db604ba88a9cc74f2dedf495e"
+    },
+    "pieces/e217d24d60426a80e5c56094c892300d323321ca2078a32b4a21cecc69e24fcc": {
+      "bytes": 315,
+      "mode": "0644",
+      "sha256": "aa27cc0b67384adb389958d8d0b16834890e62b0ead6b1b7c8ce325a9eb218c6"
+    },
+    "pieces/e9a17532ccaa450e02bdc8f4f415f3ec9333c7c44fd6a3e9b1370ea62d04d342": {
+      "bytes": 997,
+      "mode": "0644",
+      "sha256": "7ba38548f2b04d663dd7592ca3374e31900df82b766efba57cf7afb702dea368"
+    },
+    "pieces/ebdf3efc3b2237b1375e1be37c53fb9f2706e9540047ef2938767cb8ed503bcd": {
+      "bytes": 997,
+      "mode": "0644",
+      "sha256": "fe0b1f689ddaeea30f3a58390c27cbc5b9556f16fe32f581f14e80e9797a9e6d"
+    },
+    "pieces/eec289e697c0dd677bce23d37848c564cff0a90137c8a05e7ff46a862648c82a": {
+      "bytes": 997,
+      "mode": "0644",
+      "sha256": "be380931976d3ddc64a75f42b41d937c39d54575076eb590e0cbc1e5a2ffc362"
+    },
+    "pieces/f6c1cd2f6d16e1fd78fd346b65bf466da0bce8c8173676cea9b7f2ed0968d349": {
+      "bytes": 997,
+      "mode": "0644",
+      "sha256": "f2d0af4c245e9a4e9619a437e62ced084a06b15493a7eec12ed76b7fd42ab8f7"
+    },
+    "pieces/f820611c19fb188ecf5e8da151de62ff3d070adb4c4d6e3825676b4cdba6ef82": {
+      "bytes": 776,
+      "mode": "0644",
+      "sha256": "96d5c9da67570df015daf6df695aadb66e586c92b83e29460531e74956d871d2"
+    },
+    "security_records_hex.bin": {
+      "bytes": 607510,
+      "mode": "0644",
+      "sha256": "e84bb4ce5a000eeca2908511e27b6e828bc0cc65c1c92d8bb974577a4c057e79"
+    },
+    "source_objects/33d528fa25ce7413cea6f84bc6025cf433ab8c9f80f094a9595ffa0bf55688e2": {
+      "bytes": 131,
+      "mode": "0644",
+      "sha256": "33d528fa25ce7413cea6f84bc6025cf433ab8c9f80f094a9595ffa0bf55688e2"
+    },
+    "sources.json": {
+      "bytes": 9373,
+      "mode": "0644",
+      "sha256": "11becb0cd175d6c226d3aae3829302f848f66feda37c73560a73464d6cc34ddf"
+    },
+    "trusted.json": {
+      "bytes": 15592,
+      "mode": "0644",
+      "sha256": "83f5301f61e97c508f0ac8d863a22caaac86f6834b8c1eb12872b7f9b1b6c9da"
+    }
+  },
+  "guard": {
+    "file": "review_example.py",
+    "sha256": "2b64880380720c6ea9f4a504f6e0e1b7cdb3457e34177464f1ed1839ec3bd30c"
+  },
+  "historical_ubuntu_packages": {
+    "base": {
+      "bytes": 29983772,
+      "sha256": "6bc2cde3930ad088b3bb46fa45279e96d25bc3810f209850ecbe4722711874f9",
+      "url": "https://cdimage.ubuntu.com/ubuntu-base/releases/24.04/release/ubuntu-base-24.04.3-base-amd64.tar.gz"
+    },
+    "cdimage_signer": "843938DF228D22F7B3742BC0D94AA3F0EFE21092",
+    "indexes": {
+      "20250915": {
+        "bytes": 1389372,
+        "date": "20250915",
+        "index_url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/dists/noble-updates/main/binary-amd64/Packages.xz",
+        "sha256": "4db432c7a13968e58a66ce9e55fb9abc0a93d47ab16c64084261bf162d78451e",
+        "signed_release": "20250915.InRelease",
+        "signed_release_sha256": "f8d8a8cd97513622a24c1908d33e09f4456618f25647a86061ab4b46f9be93bf",
+        "suite": "noble-updates"
+      },
+      "20251101": {
+        "bytes": 1573376,
+        "date": "20251101",
+        "index_url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/dists/noble-updates/main/binary-amd64/Packages.xz",
+        "sha256": "9d79ddd5564c3f1f188f43804971e8d8fc8a3d8aa407bf88bb5de3a0190036cf",
+        "signed_release": "20251101.InRelease",
+        "signed_release_sha256": "bf52802bc774509c6cc5fa0bcac0a8c43e70432b42ffbb58b65492789ea1eb97",
+        "suite": "noble-updates"
+      },
+      "20251101-base": {
+        "bytes": 1401160,
+        "date": "20251101",
+        "index_url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/dists/noble/main/binary-amd64/Packages.xz",
+        "sha256": "2a6a199e1031a5c279cb346646d594993f35b1c03dd4a82aaa0323980dd92451",
+        "signed_release": "20251101-base.InRelease",
+        "signed_release_sha256": "cdb2f31d809f589719a53c6ad15f255b27569c4059542ada282aaa21b8e164b0",
+        "suite": "noble"
+      }
+    },
+    "package_signer": "F6ECB3762474EDA9D21B7022871920D1991BC93C",
+    "packages": {
+      "binutils-common": {
+        "bytes": 239954,
+        "file": "binutils-common_2.42-4ubuntu2.5_amd64.deb",
+        "name": "binutils-common",
+        "sha256": "c069b6b9b885194344ba01b088a20b2dd151b2951fd30ee14902d91322a812d1",
+        "snapshot": "20250915",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/binutils-common_2.42-4ubuntu2.5_amd64.deb",
+        "version": "2.42-4ubuntu2.5"
+      },
+      "binutils-x86-64-linux-gnu": {
+        "bytes": 2462026,
+        "file": "binutils-x86-64-linux-gnu_2.42-4ubuntu2.5_amd64.deb",
+        "name": "binutils-x86-64-linux-gnu",
+        "sha256": "d09ca6f3e0906eeaf2ffbdde802b8cc4f7bd7a642e814598d96db7fa47e30637",
+        "snapshot": "20250915",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/binutils-x86-64-linux-gnu_2.42-4ubuntu2.5_amd64.deb",
+        "version": "2.42-4ubuntu2.5"
+      },
+      "gcc-13-x86-64-linux-gnu": {
+        "bytes": 21089252,
+        "file": "gcc-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04_amd64.deb",
+        "name": "gcc-13-x86-64-linux-gnu",
+        "sha256": "7cd398670e8306eabc9e77202f356a3206c440bd9f3dc764680a19be01784776",
+        "snapshot": "20251101",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/gcc-13/gcc-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04_amd64.deb",
+        "version": "13.3.0-6ubuntu2~24.04"
+      },
+      "libbinutils": {
+        "bytes": 576508,
+        "file": "libbinutils_2.42-4ubuntu2.5_amd64.deb",
+        "name": "libbinutils",
+        "sha256": "57a86e1dccdf831e70cceea279c31e0c09e64d8f8a6bc671e4eb6546dd367d8d",
+        "snapshot": "20250915",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/libbinutils_2.42-4ubuntu2.5_amd64.deb",
+        "version": "2.42-4ubuntu2.5"
+      },
+      "libc-bin": {
+        "bytes": 681794,
+        "file": "libc-bin_2.39-0ubuntu8.6_amd64.deb",
+        "name": "libc-bin",
+        "sha256": "5ae592d8933493126a4c56438bfb8a2dda4e2c6727a34363d4673090f3ba2dee",
+        "snapshot": "20251101",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/glibc/libc-bin_2.39-0ubuntu8.6_amd64.deb",
+        "version": "2.39-0ubuntu8.6"
+      },
+      "libc-dev-bin": {
+        "bytes": 20418,
+        "file": "libc-dev-bin_2.39-0ubuntu8.6_amd64.deb",
+        "name": "libc-dev-bin",
+        "sha256": "d1ce28178e676c810beee01de2698c8d0f811c6bfac2518cea2514b39ff00237",
+        "snapshot": "20251101",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/glibc/libc-dev-bin_2.39-0ubuntu8.6_amd64.deb",
+        "version": "2.39-0ubuntu8.6"
+      },
+      "libc6": {
+        "bytes": 3262958,
+        "file": "libc6_2.39-0ubuntu8.6_amd64.deb",
+        "name": "libc6",
+        "sha256": "cb11743530ba3ee0f943f4124b13dac50363a36842d682be65cd2beb5073c33e",
+        "snapshot": "20251101",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/glibc/libc6_2.39-0ubuntu8.6_amd64.deb",
+        "version": "2.39-0ubuntu8.6"
+      },
+      "libc6-dev": {
+        "bytes": 2124546,
+        "file": "libc6-dev_2.39-0ubuntu8.6_amd64.deb",
+        "name": "libc6-dev",
+        "sha256": "a595353fc0dfb52872e5a61b09513ca928ea5be74b888883fda9696b7549f3ab",
+        "snapshot": "20251101",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/glibc/libc6-dev_2.39-0ubuntu8.6_amd64.deb",
+        "version": "2.39-0ubuntu8.6"
+      },
+      "libctf-nobfd0": {
+        "bytes": 97716,
+        "file": "libctf-nobfd0_2.42-4ubuntu2.5_amd64.deb",
+        "name": "libctf-nobfd0",
+        "sha256": "61bfedf28763b9b4b04cdae9b4207bfc12c0261aa34a8292e837db5856e0d7c0",
+        "snapshot": "20250915",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/libctf-nobfd0_2.42-4ubuntu2.5_amd64.deb",
+        "version": "2.42-4ubuntu2.5"
+      },
+      "libctf0": {
+        "bytes": 94486,
+        "file": "libctf0_2.42-4ubuntu2.5_amd64.deb",
+        "name": "libctf0",
+        "sha256": "101f802ee820545c60060bc93f5058e60989351c7e831da73946f5247cae24b1",
+        "snapshot": "20250915",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/libctf0_2.42-4ubuntu2.5_amd64.deb",
+        "version": "2.42-4ubuntu2.5"
+      },
+      "libgcc-13-dev": {
+        "bytes": 2681168,
+        "file": "libgcc-13-dev_13.3.0-6ubuntu2~24.04_amd64.deb",
+        "name": "libgcc-13-dev",
+        "sha256": "ea61cc40833b78517933725a7b9a1d6b9d2047785f68577ddadfd064cc193397",
+        "snapshot": "20251101",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/gcc-13/libgcc-13-dev_13.3.0-6ubuntu2~24.04_amd64.deb",
+        "version": "13.3.0-6ubuntu2~24.04"
+      },
+      "libgcc-s1": {
+        "bytes": 78552,
+        "file": "libgcc-s1_14.2.0-4ubuntu2~24.04_amd64.deb",
+        "name": "libgcc-s1",
+        "sha256": "569fda5c9419b14ff5fa03ea7fba36e2bd0e54c62c4e7fd6b4a917e38c422a8d",
+        "snapshot": "20251101",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/gcc-14/libgcc-s1_14.2.0-4ubuntu2~24.04_amd64.deb",
+        "version": "14.2.0-4ubuntu2~24.04"
+      },
+      "libgprofng0": {
+        "bytes": 848710,
+        "file": "libgprofng0_2.42-4ubuntu2.5_amd64.deb",
+        "name": "libgprofng0",
+        "sha256": "bad6f9da5312a5c0c13e678a2d7eadf110a6b364ce3275162750af491d26135f",
+        "snapshot": "20250915",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/libgprofng0_2.42-4ubuntu2.5_amd64.deb",
+        "version": "2.42-4ubuntu2.5"
+      },
+      "libjansson4": {
+        "bytes": 32830,
+        "file": "libjansson4_2.14-2build2_amd64.deb",
+        "name": "libjansson4",
+        "sha256": "0cf79113f5d193ce9af2be2ff4b2c3b30dd4e55a0b6c47f7d28f6c849ff3aa60",
+        "snapshot": "20251101-base",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/j/jansson/libjansson4_2.14-2build2_amd64.deb",
+        "version": "2.14-2build2"
+      },
+      "libsframe1": {
+        "bytes": 15480,
+        "file": "libsframe1_2.42-4ubuntu2.5_amd64.deb",
+        "name": "libsframe1",
+        "sha256": "55829d9356ce730a9df6ebeb0dca9c4bc4b439ca48936cb4b32c6bd4ed3f33e3",
+        "snapshot": "20250915",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/libsframe1_2.42-4ubuntu2.5_amd64.deb",
+        "version": "2.42-4ubuntu2.5"
+      },
+      "libstdc++6": {
+        "bytes": 791272,
+        "file": "libstdc++6_14.2.0-4ubuntu2~24.04_amd64.deb",
+        "name": "libstdc++6",
+        "sha256": "94e22b11b7dc0e5d50b795ea7ea0bacce94ad48692f3e3a72feccb220e50d895",
+        "snapshot": "20251101",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/gcc-14/libstdc++6_14.2.0-4ubuntu2~24.04_amd64.deb",
+        "version": "14.2.0-4ubuntu2~24.04"
+      }
+    }
+  },
+  "historical_ubuntu_rust_compiler_and_linker": {
+    "cc": {
+      "path": "/usr/bin/x86_64-linux-gnu-gcc-13",
+      "sha256": "6117c52522997d2aaccb2b52b3c6bf42c0a6c5edb1d718431fed6b2fc5fec234",
+      "version": "x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0"
+    },
+    "dynamic_dependencies": "\tlinux-vdso.so.1 (0x00007fa44d601000)\n\tlibgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007fa44d555000)\n\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007fa44d343000)\n\t/lib64/ld-linux-x86-64.so.2 (0x00007fa44d603000)\n",
+    "ld": {
+      "path": "/usr/bin/x86_64-linux-gnu-ld.bfd",
+      "sha256": "5b674ea1d7017c2929f3c52c43487478bb240ecdd7197a25cce3813a70329a5c",
+      "version": "GNU ld (GNU Binutils for Ubuntu) 2.42"
+    },
+    "ldd": {
+      "path": "/usr/bin/ldd",
+      "sha256": "429938a30ba5d51f4cdba476e8f8f8b1595d51b14a665ab6edf642454ff662ea",
+      "version": "ldd (Ubuntu GLIBC 2.39-0ubuntu8.6) 2.39"
+    }
+  },
+  "positive_driver": {
+    "file": "payload/kit/tools/fresh_check.py",
+    "sha256": "ec61a93a2a7042ba4e5e0d3cf02ec67290d9d7a2bcb065e686ecc399b548e67a"
+  },
+  "private_candidate_source": {
+    "bytes": 15138671,
+    "filename": "Speak-Up-and-Privacy-Engine-private-release-candidates-2.zip",
+    "member": "runner/privacy-engine-synthetic.bundle",
+    "member_sha256": "1d7c21d3683c7edc1eed27f7b0ec65c76f470214b62123a7853cd30db39f977f",
+    "refs": {
+      "main": {
+        "commit": "6909bad9a2e5c3eebccd1c8fc1b47af4ad09d6b6",
+        "files": 2125,
+        "tree": "d940a8b4b0842f32dff6f1cfd73ee953cfe19a10"
+      },
+      "runtime-minimum": {
+        "commit": "0849adbfca079ac189ee17438cae605f4b4ad50d",
+        "files": 2116,
+        "tree": "b1221d321c9294398334bb65753121678de3be73"
+      }
+    },
+    "rust_subtree_git": "8be78c0d5c7e630afbc8e85ba5d552222a0c7b63",
+    "sha256": "d40c0324baad8f23d25319e42f41e212fb7b03a8d34820760081ceaf01fcbc4f"
+  },
+  "private_replay_evidence": {
+    "bytes": 1722177,
+    "filename": "Privacy-Engine-private-narrow-successor-independent-retest.zip",
+    "sha256": "39fa16bb3db6e0515a17948ca43fb2ec9741a1241dbfe1dad8634cac75d72f8e"
+  },
+  "private_source_packet": {
+    "archive": "Privacy-Engine-private-narrow-successor-retest.zip",
+    "bytes": 1578890,
+    "entries": 5,
+    "manifested": 4,
+    "member_pins": {
+      "FORMAL-RETEST.md": {
+        "bytes": 2807,
+        "sha256": "ff254c6c3a2a5093108550b17a613e9db79bb3c3034dc58e7348c8cc0320e31e"
+      },
+      "PREPARATION-RESULTS.json": {
+        "bytes": 5694,
+        "sha256": "c68ee365bda25e76949d65ef9a1b120297c85b92eebb3ea264b715c415ceaaf7"
+      },
+      "SUCCESSOR-PINS.json": {
+        "bytes": 571,
+        "sha256": "193248bdbf4310708e8336cf580b11190a29cbfb176f890fb03fa5615e144b82"
+      },
+      "private-narrow-successor.bundle": {
+        "bytes": 1588409,
+        "sha256": "41316b17e13535a037efd129cb4725dfb6933082ae3880a2b17beaa97042b3a8"
+      }
+    },
+    "sha256": "d3c840db80ef81a520ece5a7fbcb10c72207addffbc8b3afe727b0f45c59e211"
+  },
+  "private_successor": {
+    "cleared_manifest_sha256": "219cb155a6a5b36512da0a7c57c706995b5a2034ef67bfdbc0dfae154339d114",
+    "commit": "5186a931eefb634eaf7c1a49372f08efda56fb07",
+    "runtime_manifest_sha256": "018f5eb1ade7c2ad17ccff16a4ea54fd4009d32bf38f20211e013be888c92fc0",
+    "tree": "d22d6bac659dcde3f936531e4ca62b0b7b8c54e5"
+  },
+  "public_definition": {
+    "commit": "266e796893e9377706ca1567bd9584ad46358ed1",
+    "files": 92,
+    "tree": "9bc9c8fd960527965207121f6911b7089e829a65",
+    "url": "https://github.com/sarobinson2011/privacy-engine"
+  },
+  "public_sprint_tool_inputs": {
+    "architecture": "x86_64-linux-gnu",
+    "files": [
+      {
+        "bytes": 29983772,
+        "file": "ubuntu-base-24.04.3-base-amd64.tar.gz",
+        "group": "ubuntu-base",
+        "sha256": "6bc2cde3930ad088b3bb46fa45279e96d25bc3810f209850ecbe4722711874f9",
+        "url": "https://cdimage.ubuntu.com/ubuntu-base/releases/24.04/release/ubuntu-base-24.04.3-base-amd64.tar.gz"
+      },
+      {
+        "bytes": 1573376,
+        "file": "20251101.xz",
+        "group": "ubuntu-index",
+        "sha256": "9d79ddd5564c3f1f188f43804971e8d8fc8a3d8aa407bf88bb5de3a0190036cf",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/dists/noble-updates/main/binary-amd64/Packages.xz"
+      },
+      {
+        "bytes": 1401160,
+        "file": "20251101-base.xz",
+        "group": "ubuntu-index",
+        "sha256": "2a6a199e1031a5c279cb346646d594993f35b1c03dd4a82aaa0323980dd92451",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/dists/noble/main/binary-amd64/Packages.xz"
+      },
+      {
+        "bytes": 1389372,
+        "file": "20250915.xz",
+        "group": "ubuntu-index",
+        "sha256": "4db432c7a13968e58a66ce9e55fb9abc0a93d47ab16c64084261bf162d78451e",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/dists/noble-updates/main/binary-amd64/Packages.xz"
+      },
+      {
+        "bytes": 239954,
+        "file": "binutils-common_2.42-4ubuntu2.5_amd64.deb",
+        "group": "ubuntu-package",
+        "sha256": "c069b6b9b885194344ba01b088a20b2dd151b2951fd30ee14902d91322a812d1",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/binutils-common_2.42-4ubuntu2.5_amd64.deb"
+      },
+      {
+        "bytes": 2462026,
+        "file": "binutils-x86-64-linux-gnu_2.42-4ubuntu2.5_amd64.deb",
+        "group": "ubuntu-package",
+        "sha256": "d09ca6f3e0906eeaf2ffbdde802b8cc4f7bd7a642e814598d96db7fa47e30637",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/binutils-x86-64-linux-gnu_2.42-4ubuntu2.5_amd64.deb"
+      },
+      {
+        "bytes": 21089252,
+        "file": "gcc-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04_amd64.deb",
+        "group": "ubuntu-package",
+        "sha256": "7cd398670e8306eabc9e77202f356a3206c440bd9f3dc764680a19be01784776",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/gcc-13/gcc-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04_amd64.deb"
+      },
+      {
+        "bytes": 576508,
+        "file": "libbinutils_2.42-4ubuntu2.5_amd64.deb",
+        "group": "ubuntu-package",
+        "sha256": "57a86e1dccdf831e70cceea279c31e0c09e64d8f8a6bc671e4eb6546dd367d8d",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/libbinutils_2.42-4ubuntu2.5_amd64.deb"
+      },
+      {
+        "bytes": 681794,
+        "file": "libc-bin_2.39-0ubuntu8.6_amd64.deb",
+        "group": "ubuntu-package",
+        "sha256": "5ae592d8933493126a4c56438bfb8a2dda4e2c6727a34363d4673090f3ba2dee",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/glibc/libc-bin_2.39-0ubuntu8.6_amd64.deb"
+      },
+      {
+        "bytes": 20418,
+        "file": "libc-dev-bin_2.39-0ubuntu8.6_amd64.deb",
+        "group": "ubuntu-package",
+        "sha256": "d1ce28178e676c810beee01de2698c8d0f811c6bfac2518cea2514b39ff00237",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/glibc/libc-dev-bin_2.39-0ubuntu8.6_amd64.deb"
+      },
+      {
+        "bytes": 3262958,
+        "file": "libc6_2.39-0ubuntu8.6_amd64.deb",
+        "group": "ubuntu-package",
+        "sha256": "cb11743530ba3ee0f943f4124b13dac50363a36842d682be65cd2beb5073c33e",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/glibc/libc6_2.39-0ubuntu8.6_amd64.deb"
+      },
+      {
+        "bytes": 2124546,
+        "file": "libc6-dev_2.39-0ubuntu8.6_amd64.deb",
+        "group": "ubuntu-package",
+        "sha256": "a595353fc0dfb52872e5a61b09513ca928ea5be74b888883fda9696b7549f3ab",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/glibc/libc6-dev_2.39-0ubuntu8.6_amd64.deb"
+      },
+      {
+        "bytes": 97716,
+        "file": "libctf-nobfd0_2.42-4ubuntu2.5_amd64.deb",
+        "group": "ubuntu-package",
+        "sha256": "61bfedf28763b9b4b04cdae9b4207bfc12c0261aa34a8292e837db5856e0d7c0",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/libctf-nobfd0_2.42-4ubuntu2.5_amd64.deb"
+      },
+      {
+        "bytes": 94486,
+        "file": "libctf0_2.42-4ubuntu2.5_amd64.deb",
+        "group": "ubuntu-package",
+        "sha256": "101f802ee820545c60060bc93f5058e60989351c7e831da73946f5247cae24b1",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/libctf0_2.42-4ubuntu2.5_amd64.deb"
+      },
+      {
+        "bytes": 2681168,
+        "file": "libgcc-13-dev_13.3.0-6ubuntu2~24.04_amd64.deb",
+        "group": "ubuntu-package",
+        "sha256": "ea61cc40833b78517933725a7b9a1d6b9d2047785f68577ddadfd064cc193397",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/gcc-13/libgcc-13-dev_13.3.0-6ubuntu2~24.04_amd64.deb"
+      },
+      {
+        "bytes": 78552,
+        "file": "libgcc-s1_14.2.0-4ubuntu2~24.04_amd64.deb",
+        "group": "ubuntu-package",
+        "sha256": "569fda5c9419b14ff5fa03ea7fba36e2bd0e54c62c4e7fd6b4a917e38c422a8d",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/gcc-14/libgcc-s1_14.2.0-4ubuntu2~24.04_amd64.deb"
+      },
+      {
+        "bytes": 848710,
+        "file": "libgprofng0_2.42-4ubuntu2.5_amd64.deb",
+        "group": "ubuntu-package",
+        "sha256": "bad6f9da5312a5c0c13e678a2d7eadf110a6b364ce3275162750af491d26135f",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/libgprofng0_2.42-4ubuntu2.5_amd64.deb"
+      },
+      {
+        "bytes": 32830,
+        "file": "libjansson4_2.14-2build2_amd64.deb",
+        "group": "ubuntu-package",
+        "sha256": "0cf79113f5d193ce9af2be2ff4b2c3b30dd4e55a0b6c47f7d28f6c849ff3aa60",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/j/jansson/libjansson4_2.14-2build2_amd64.deb"
+      },
+      {
+        "bytes": 15480,
+        "file": "libsframe1_2.42-4ubuntu2.5_amd64.deb",
+        "group": "ubuntu-package",
+        "sha256": "55829d9356ce730a9df6ebeb0dca9c4bc4b439ca48936cb4b32c6bd4ed3f33e3",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/libsframe1_2.42-4ubuntu2.5_amd64.deb"
+      },
+      {
+        "bytes": 791272,
+        "file": "libstdc++6_14.2.0-4ubuntu2~24.04_amd64.deb",
+        "group": "ubuntu-package",
+        "sha256": "94e22b11b7dc0e5d50b795ea7ea0bacce94ad48692f3e3a72feccb220e50d895",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/gcc-14/libstdc++6_14.2.0-4ubuntu2~24.04_amd64.deb"
+      },
+      {
+        "bytes": 72901032,
+        "file": "rustc-1.85.1-x86_64-unknown-linux-gnu.tar.xz",
+        "group": "rust-component",
+        "sha256": "92a5c532b9e87912190128704e0d65825912e3b08a6ee9203c4068d6d1df62c4",
+        "url": "https://static.rust-lang.org/dist/2025-03-18/rustc-1.85.1-x86_64-unknown-linux-gnu.tar.xz"
+      },
+      {
+        "bytes": 30609224,
+        "file": "rust-std-1.85.1-x86_64-unknown-linux-gnu.tar.xz",
+        "group": "rust-component",
+        "sha256": "0aaeffba85359503f874315cd08e0ae8490275d14b41470d36d4fa57fd085916",
+        "url": "https://static.rust-lang.org/dist/2025-03-18/rust-std-1.85.1-x86_64-unknown-linux-gnu.tar.xz"
+      },
+      {
+        "bytes": 9177052,
+        "file": "cargo-1.85.1-x86_64-unknown-linux-gnu.tar.xz",
+        "group": "rust-component",
+        "sha256": "7373132c13e394755d15f01bda4374af59b4daef01b12a83cb3df3f3be38e289",
+        "url": "https://static.rust-lang.org/dist/2025-03-18/cargo-1.85.1-x86_64-unknown-linux-gnu.tar.xz"
+      },
+      {
+        "bytes": 881345,
+        "file": "channel-rust-1.85.1.toml",
+        "group": "rust-manifest",
+        "sha256": "1e7dae690cd12e27405a97e64704917489a27c650201bf47780a936055d67909",
+        "url": "https://static.rust-lang.org/dist/channel-rust-1.85.1.toml"
+      },
+      {
+        "bytes": 34143739,
+        "file": "cpython-3.12.14+20260814-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz",
+        "group": "python",
+        "sha256": "5acfa3e9ba26b51ae161c83aff278da915b590d22373a424b2ba55b8afe91fcc",
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20260814/cpython-3.12.14%2B20260814-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"
+      },
+      {
+        "bytes": 219572,
+        "file": "cffi-2.0.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+        "group": "wheel",
+        "sha256": "3e17ed538242334bf70832644a32a7aae3d83b57567f9fd60a26257e992b79ba",
+        "url": "https://files.pythonhosted.org/packages/78/2d/7fa73dfa841b5ac06c7b8855cfc18622132e365f5b81d02230333ff26e9e/cffi-2.0.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+      },
+      {
+        "bytes": 4746230,
+        "file": "cryptography-50.0.1-cp311-abi3-manylinux_2_34_x86_64.whl",
+        "group": "wheel",
+        "sha256": "51afcfceb15597cf2635068e4ac9a56b2abde622edde17f37d85fd7b5306497a",
+        "url": "https://files.pythonhosted.org/packages/85/66/6ccca4722987ddedaa7fc9c3f4708af7431f5535666c174350830888c6b7/cryptography-50.0.1-cp311-abi3-manylinux_2_34_x86_64.whl"
+      },
+      {
+        "bytes": 118140,
+        "file": "pycparser-2.23-py3-none-any.whl",
+        "group": "wheel",
+        "sha256": "e5c6e8d3fbad53479cab09ac03729e0a9faf2bee3db8208a550daf5af81a5934",
+        "url": "https://files.pythonhosted.org/packages/a0/e3/59cd50310fc9b59512193629e1984c1f95e5c8ae6e5d8c69532ccc65a7fe/pycparser-2.23-py3-none-any.whl"
+      },
+      {
+        "bytes": 10718702,
+        "file": "cpp-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04_amd64.deb",
+        "group": "ubuntu-cpp",
+        "sha256": "595791da223beec7cbbe6b77906a7c3c1a3946ac5b406c50624d0ec272f25ce7",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/gcc-13/cpp-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04_amd64.deb"
+      },
+      {
+        "bytes": 12161784,
+        "file": "g++-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04_amd64.deb",
+        "group": "ubuntu-cpp",
+        "sha256": "1bc039e8eddd918d0bc23887ee0b9f615b8fde89bbf99552817f4fba6e079707",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/gcc-13/g++-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04_amd64.deb"
+      },
+      {
+        "bytes": 253460,
+        "file": "libgmp10_6.3.0+dfsg-2ubuntu6.1_amd64.deb",
+        "group": "ubuntu-cpp",
+        "sha256": "285f8a505dfa8e1b33f357a9d8d3477ad35bf18c0b34771a6df4c25923f3ae0d",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/gmp/libgmp10_6.3.0+dfsg-2ubuntu6.1_amd64.deb"
+      },
+      {
+        "bytes": 679812,
+        "file": "libisl23_0.26-3build1.1_amd64.deb",
+        "group": "ubuntu-cpp",
+        "sha256": "4e040926e50fb961fae9bf95660189d468336a4a17bc321872c434fc8f777e7f",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/i/isl/libisl23_0.26-3build1.1_amd64.deb"
+      },
+      {
+        "bytes": 54636,
+        "file": "libmpc3_1.3.1-1build1.1_amd64.deb",
+        "group": "ubuntu-cpp",
+        "sha256": "cebe6098bb3d66fdacac9dc6fe406a651216d9c00f27c3f9c159d15d96cdf864",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/m/mpclib3/libmpc3_1.3.1-1build1.1_amd64.deb"
+      },
+      {
+        "bytes": 353020,
+        "file": "libmpfr6_4.2.1-1build1.1_amd64.deb",
+        "group": "ubuntu-cpp",
+        "sha256": "aebc1c8b69a1f98bb43dfc268daecd181116dbf40b13ee4e822eb4bdd52b493a",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/m/mpfr4/libmpfr6_4.2.1-1build1.1_amd64.deb"
+      },
+      {
+        "bytes": 2407976,
+        "file": "libssl-dev_3.0.13-0ubuntu3.6_amd64.deb",
+        "group": "ubuntu-cpp",
+        "sha256": "0534baee14fe003961b9ab9be3ec2bfec550248ba5c76540c39c8d084e236b1b",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/o/openssl/libssl-dev_3.0.13-0ubuntu3.6_amd64.deb"
+      },
+      {
+        "bytes": 1940250,
+        "file": "libssl3t64_3.0.13-0ubuntu3.6_amd64.deb",
+        "group": "ubuntu-cpp",
+        "sha256": "a6059538ad654c2eeb398445d832b8cc803f44f5c4199aa20eef2fc7dcac8bc8",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/o/openssl/libssl3t64_3.0.13-0ubuntu3.6_amd64.deb"
+      },
+      {
+        "bytes": 2419924,
+        "file": "libstdc++-13-dev_13.3.0-6ubuntu2~24.04_amd64.deb",
+        "group": "ubuntu-cpp",
+        "sha256": "36823aa43f8ecf5e0d6848b4a4c174c83356178901c268b24647737b0c0e4fd7",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/gcc-13/libstdc++-13-dev_13.3.0-6ubuntu2~24.04_amd64.deb"
+      },
+      {
+        "bytes": 299472,
+        "file": "libzstd1_1.5.5+dfsg2-2build1.1_amd64.deb",
+        "group": "ubuntu-cpp",
+        "sha256": "dfcf25061e07aad7efd3f4f880ba5ad4d4d09ebe7fc8cc77ab6b8a161d6d4727",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/libz/libzstd/libzstd1_1.5.5+dfsg2-2build1.1_amd64.deb"
+      },
+      {
+        "bytes": 1931300,
+        "file": "linux-libc-dev_6.8.0-87.88_amd64.deb",
+        "group": "ubuntu-cpp",
+        "sha256": "e91075e3ef9178aa6c1c2bdaf02db1abd48aecf4a989989bedc0983c0ee3e3af",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/l/linux/linux-libc-dev_6.8.0-87.88_amd64.deb"
+      },
+      {
+        "bytes": 62850,
+        "file": "zlib1g_1.3.dfsg-3.1ubuntu2.1_amd64.deb",
+        "group": "ubuntu-cpp",
+        "sha256": "7074b6a2f6367a10d280c00a1cb02e74277709180bab4f2491a2f355ab2d6c20",
+        "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/z/zlib/zlib1g_1.3.dfsg-3.1ubuntu2.1_amd64.deb"
+      }
+    ]
+  },
+  "reference_python_wheels": [
+    {
+      "bytes": 219572,
+      "distribution": "cffi",
+      "filename": "cffi-2.0.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "sha256": "3e17ed538242334bf70832644a32a7aae3d83b57567f9fd60a26257e992b79ba",
+      "version": "2.0.0"
+    },
+    {
+      "bytes": 4746230,
+      "distribution": "cryptography",
+      "filename": "cryptography-50.0.1-cp311-abi3-manylinux_2_34_x86_64.whl",
+      "sha256": "51afcfceb15597cf2635068e4ac9a56b2abde622edde17f37d85fd7b5306497a",
+      "version": "50.0.1"
+    },
+    {
+      "bytes": 118140,
+      "distribution": "pycparser",
+      "filename": "pycparser-2.23-py3-none-any.whl",
+      "sha256": "e5c6e8d3fbad53479cab09ac03729e0a9faf2bee3db8208a550daf5af81a5934",
+      "version": "2.23"
+    }
+  ],
+  "runtime_python": "3.12.14",
+  "rust_crate_inputs": {
+    "build_manifest_sha256": "02ecac662c84e93deb142766c40d414d2883fb81f0a6b36e303807a35c709f8d",
+    "features_sha256": "b7421920992c670b991ec937b789bb35bb946ffad8f6a4f08aaabc09126c8114",
+    "recipe_sha256": "866a56d4fbc650fd24b2f075f9ce163eeedd93ade0b9cb4c69265fb4e24d76fd",
+    "sources": {
+      ".cargo/config.toml": "77e9219c27274120197571fd165cbe4121963b5ad3bc0b20b383c86ef0ce6c2b",
+      "Cargo.lock": "5a0471eaea333b25ca150a462bfd7dfcbfaf289342b0956cd7c200b0103a595e",
+      "Cargo.toml": "7b57abb2689fbe41237a44d0e56035d43acf017723d43a02fbd5dd8a9522ae74",
+      "src/main.rs": "d52c42a38c40e30c7d07cf07b546882b6bbfdb8a725a37aa17b1354fb2406030"
+    },
+    "vendor_files_verified": 1422
+  },
+  "rust_recipe_evidence": {
+    "bytes": 776570,
+    "filename": "Privacy-Engine-Candidate-2-Rust-build-check.zip",
+    "sha256": "608c349a8f0943dcedd15fa74cbdd746cd2ab1f88bfd3983d4e7db32233a5fbd"
+  },
+  "rust_shipped": {
+    "bytes": 440816,
+    "mode": "0755",
+    "sha256": "3d8b65ea87eb5b5a680c9c51c6897a8c32641f1580947046d1cc6c7f765c152b"
+  },
+  "rust_toolchain": {
+    "components": {
+      "cargo": {
+        "bytes": 9177052,
+        "sha256": "7373132c13e394755d15f01bda4374af59b4daef01b12a83cb3df3f3be38e289",
+        "url": "https://static.rust-lang.org/dist/2025-03-18/cargo-1.85.1-x86_64-unknown-linux-gnu.tar.xz"
+      },
+      "rust-std": {
+        "bytes": 30609224,
+        "sha256": "0aaeffba85359503f874315cd08e0ae8490275d14b41470d36d4fa57fd085916",
+        "url": "https://static.rust-lang.org/dist/2025-03-18/rust-std-1.85.1-x86_64-unknown-linux-gnu.tar.xz"
+      },
+      "rustc": {
+        "bytes": 72901032,
+        "sha256": "92a5c532b9e87912190128704e0d65825912e3b08a6ee9203c4068d6d1df62c4",
+        "url": "https://static.rust-lang.org/dist/2025-03-18/rustc-1.85.1-x86_64-unknown-linux-gnu.tar.xz"
+      }
+    },
+    "official_manifest_sha256": "1e7dae690cd12e27405a97e64704917489a27c650201bf47780a936055d67909",
+    "official_manifest_url": "https://static.rust-lang.org/dist/channel-rust-1.85.1.toml",
+    "target": "x86_64-unknown-linux-gnu",
+    "version": "1.85.1"
+  }
+}

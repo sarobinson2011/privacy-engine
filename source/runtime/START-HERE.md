@@ -1,0 +1,13 @@
+# Privacy Engine narrow successor
+
+Private technical review only. Public distribution is on HOLD.
+
+The payload contains 252 intact 4AA kit files and the exact 92-file definition export. It carries the approved MIT notice. This technical stage omits the mixed historical evidence ZIP, both legacy definition manifests and both old 4AA package and selection manifests. The originals remain in the private handovers. It also omits the Cargo vendor and Dalek source-review trees from this runtime probe. Restore any source or notices required for a cleared distribution before review of an export. The build manifest, source and component identities used by the retained runtime stay pinned. This is a conservative proposed payload for the nine-stage example.
+
+RUNTIME-MANIFEST.json binds the exact private payload set, bytes, hashes and modes. CLEARED-FILES.json records the 98 files and markers with a recorded basis in that inventory, subject to their stated scope and notices. PAYLOAD-HOLDS.tsv retains 247 whole-path holds or partial clearances, including the 89 fixture paths and five ELFs. The fixture approval covers original contributions. The MIT approval covers the original adapter and its contribution to the ELF. Component obligations stay attached. The newly prepared review wrapper and delivery terms also need review for a public runnable kit.
+
+From a fresh private clone, verify the payload with python3.12 -I -B review_example.py --verify. The --check-payload-clearance check must exit 1. The private example uses CPython 3.12.14 and the three hashes in review-wheels.txt. Install them in a separate venv from an independently staged offline wheelhouse using pip with --no-index, --only-binary=:all: and --require-hashes. Run the private example using that venv's interpreter with -I -B review_example.py --private-example. Use the same unprivileged Linux x86-64 runtime and system libcrypto.so.3 as the prior review.
+
+The requested review checks all nine configuration-bound authenticated receipts, pause, backup, completion, restore and completion again, and the signed budget bytes across restore. Verify false full-stream, qualification and admission flags. Repeat missing, modified, extra, symlink and mode controls. Audit reachable objects and clearance coverage. A technical pass leaves public distribution on HOLD. Any replacement executable needs independent build verification and repinning.
+
+Exact Candidate 2 remains preferred if it clears. Preserve its five executable pins, the original private handovers and all outreach drafts. Formal G4 publication and any tags, pushes or public distribution still require Steve's separate decision.

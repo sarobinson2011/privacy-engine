@@ -1,0 +1,184 @@
+{
+  "base": {
+    "url": "https://cdimage.ubuntu.com/ubuntu-base/releases/24.04/release/ubuntu-base-24.04.3-base-amd64.tar.gz",
+    "bytes": 29983772,
+    "sha256": "6bc2cde3930ad088b3bb46fa45279e96d25bc3810f209850ecbe4722711874f9"
+  },
+  "package_signer": "F6ECB3762474EDA9D21B7022871920D1991BC93C",
+  "cdimage_signer": "843938DF228D22F7B3742BC0D94AA3F0EFE21092",
+  "indexes": {
+    "20251101": {
+      "date": "20251101",
+      "suite": "noble-updates",
+      "index_url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/dists/noble-updates/main/binary-amd64/Packages.xz",
+      "bytes": 1573376,
+      "sha256": "9d79ddd5564c3f1f188f43804971e8d8fc8a3d8aa407bf88bb5de3a0190036cf",
+      "signed_release": "20251101.InRelease",
+      "signed_release_sha256": "bf52802bc774509c6cc5fa0bcac0a8c43e70432b42ffbb58b65492789ea1eb97"
+    },
+    "20251101-base": {
+      "date": "20251101",
+      "suite": "noble",
+      "index_url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/dists/noble/main/binary-amd64/Packages.xz",
+      "bytes": 1401160,
+      "sha256": "2a6a199e1031a5c279cb346646d594993f35b1c03dd4a82aaa0323980dd92451",
+      "signed_release": "20251101-base.InRelease",
+      "signed_release_sha256": "cdb2f31d809f589719a53c6ad15f255b27569c4059542ada282aaa21b8e164b0"
+    },
+    "20250915": {
+      "date": "20250915",
+      "suite": "noble-updates",
+      "index_url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/dists/noble-updates/main/binary-amd64/Packages.xz",
+      "bytes": 1389372,
+      "sha256": "4db432c7a13968e58a66ce9e55fb9abc0a93d47ab16c64084261bf162d78451e",
+      "signed_release": "20250915.InRelease",
+      "signed_release_sha256": "f8d8a8cd97513622a24c1908d33e09f4456618f25647a86061ab4b46f9be93bf"
+    }
+  },
+  "packages": {
+    "binutils-common": {
+      "name": "binutils-common",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/binutils-common_2.42-4ubuntu2.5_amd64.deb",
+      "version": "2.42-4ubuntu2.5",
+      "sha256": "c069b6b9b885194344ba01b088a20b2dd151b2951fd30ee14902d91322a812d1",
+      "file": "binutils-common_2.42-4ubuntu2.5_amd64.deb",
+      "bytes": 239954,
+      "snapshot": "20250915"
+    },
+    "binutils-x86-64-linux-gnu": {
+      "name": "binutils-x86-64-linux-gnu",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/binutils-x86-64-linux-gnu_2.42-4ubuntu2.5_amd64.deb",
+      "version": "2.42-4ubuntu2.5",
+      "sha256": "d09ca6f3e0906eeaf2ffbdde802b8cc4f7bd7a642e814598d96db7fa47e30637",
+      "file": "binutils-x86-64-linux-gnu_2.42-4ubuntu2.5_amd64.deb",
+      "bytes": 2462026,
+      "snapshot": "20250915"
+    },
+    "gcc-13-x86-64-linux-gnu": {
+      "name": "gcc-13-x86-64-linux-gnu",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/gcc-13/gcc-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04_amd64.deb",
+      "version": "13.3.0-6ubuntu2~24.04",
+      "sha256": "7cd398670e8306eabc9e77202f356a3206c440bd9f3dc764680a19be01784776",
+      "file": "gcc-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04_amd64.deb",
+      "bytes": 21089252,
+      "snapshot": "20251101"
+    },
+    "libbinutils": {
+      "name": "libbinutils",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/libbinutils_2.42-4ubuntu2.5_amd64.deb",
+      "version": "2.42-4ubuntu2.5",
+      "sha256": "57a86e1dccdf831e70cceea279c31e0c09e64d8f8a6bc671e4eb6546dd367d8d",
+      "file": "libbinutils_2.42-4ubuntu2.5_amd64.deb",
+      "bytes": 576508,
+      "snapshot": "20250915"
+    },
+    "libc-bin": {
+      "name": "libc-bin",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/glibc/libc-bin_2.39-0ubuntu8.6_amd64.deb",
+      "version": "2.39-0ubuntu8.6",
+      "sha256": "5ae592d8933493126a4c56438bfb8a2dda4e2c6727a34363d4673090f3ba2dee",
+      "file": "libc-bin_2.39-0ubuntu8.6_amd64.deb",
+      "bytes": 681794,
+      "snapshot": "20251101"
+    },
+    "libc-dev-bin": {
+      "name": "libc-dev-bin",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/glibc/libc-dev-bin_2.39-0ubuntu8.6_amd64.deb",
+      "version": "2.39-0ubuntu8.6",
+      "sha256": "d1ce28178e676c810beee01de2698c8d0f811c6bfac2518cea2514b39ff00237",
+      "file": "libc-dev-bin_2.39-0ubuntu8.6_amd64.deb",
+      "bytes": 20418,
+      "snapshot": "20251101"
+    },
+    "libc6": {
+      "name": "libc6",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/glibc/libc6_2.39-0ubuntu8.6_amd64.deb",
+      "version": "2.39-0ubuntu8.6",
+      "sha256": "cb11743530ba3ee0f943f4124b13dac50363a36842d682be65cd2beb5073c33e",
+      "file": "libc6_2.39-0ubuntu8.6_amd64.deb",
+      "bytes": 3262958,
+      "snapshot": "20251101"
+    },
+    "libc6-dev": {
+      "name": "libc6-dev",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/glibc/libc6-dev_2.39-0ubuntu8.6_amd64.deb",
+      "version": "2.39-0ubuntu8.6",
+      "sha256": "a595353fc0dfb52872e5a61b09513ca928ea5be74b888883fda9696b7549f3ab",
+      "file": "libc6-dev_2.39-0ubuntu8.6_amd64.deb",
+      "bytes": 2124546,
+      "snapshot": "20251101"
+    },
+    "libctf-nobfd0": {
+      "name": "libctf-nobfd0",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/libctf-nobfd0_2.42-4ubuntu2.5_amd64.deb",
+      "version": "2.42-4ubuntu2.5",
+      "sha256": "61bfedf28763b9b4b04cdae9b4207bfc12c0261aa34a8292e837db5856e0d7c0",
+      "file": "libctf-nobfd0_2.42-4ubuntu2.5_amd64.deb",
+      "bytes": 97716,
+      "snapshot": "20250915"
+    },
+    "libctf0": {
+      "name": "libctf0",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/libctf0_2.42-4ubuntu2.5_amd64.deb",
+      "version": "2.42-4ubuntu2.5",
+      "sha256": "101f802ee820545c60060bc93f5058e60989351c7e831da73946f5247cae24b1",
+      "file": "libctf0_2.42-4ubuntu2.5_amd64.deb",
+      "bytes": 94486,
+      "snapshot": "20250915"
+    },
+    "libgcc-13-dev": {
+      "name": "libgcc-13-dev",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/gcc-13/libgcc-13-dev_13.3.0-6ubuntu2~24.04_amd64.deb",
+      "version": "13.3.0-6ubuntu2~24.04",
+      "sha256": "ea61cc40833b78517933725a7b9a1d6b9d2047785f68577ddadfd064cc193397",
+      "file": "libgcc-13-dev_13.3.0-6ubuntu2~24.04_amd64.deb",
+      "bytes": 2681168,
+      "snapshot": "20251101"
+    },
+    "libgcc-s1": {
+      "name": "libgcc-s1",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/gcc-14/libgcc-s1_14.2.0-4ubuntu2~24.04_amd64.deb",
+      "version": "14.2.0-4ubuntu2~24.04",
+      "sha256": "569fda5c9419b14ff5fa03ea7fba36e2bd0e54c62c4e7fd6b4a917e38c422a8d",
+      "file": "libgcc-s1_14.2.0-4ubuntu2~24.04_amd64.deb",
+      "bytes": 78552,
+      "snapshot": "20251101"
+    },
+    "libgprofng0": {
+      "name": "libgprofng0",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/libgprofng0_2.42-4ubuntu2.5_amd64.deb",
+      "version": "2.42-4ubuntu2.5",
+      "sha256": "bad6f9da5312a5c0c13e678a2d7eadf110a6b364ce3275162750af491d26135f",
+      "file": "libgprofng0_2.42-4ubuntu2.5_amd64.deb",
+      "bytes": 848710,
+      "snapshot": "20250915"
+    },
+    "libjansson4": {
+      "name": "libjansson4",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/j/jansson/libjansson4_2.14-2build2_amd64.deb",
+      "version": "2.14-2build2",
+      "sha256": "0cf79113f5d193ce9af2be2ff4b2c3b30dd4e55a0b6c47f7d28f6c849ff3aa60",
+      "file": "libjansson4_2.14-2build2_amd64.deb",
+      "bytes": 32830,
+      "snapshot": "20251101-base"
+    },
+    "libsframe1": {
+      "name": "libsframe1",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/libsframe1_2.42-4ubuntu2.5_amd64.deb",
+      "version": "2.42-4ubuntu2.5",
+      "sha256": "55829d9356ce730a9df6ebeb0dca9c4bc4b439ca48936cb4b32c6bd4ed3f33e3",
+      "file": "libsframe1_2.42-4ubuntu2.5_amd64.deb",
+      "bytes": 15480,
+      "snapshot": "20250915"
+    },
+    "libstdc++6": {
+      "name": "libstdc++6",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/gcc-14/libstdc++6_14.2.0-4ubuntu2~24.04_amd64.deb",
+      "version": "14.2.0-4ubuntu2~24.04",
+      "sha256": "94e22b11b7dc0e5d50b795ea7ea0bacce94ad48692f3e3a72feccb220e50d895",
+      "file": "libstdc++6_14.2.0-4ubuntu2~24.04_amd64.deb",
+      "bytes": 791272,
+      "snapshot": "20251101"
+    }
+  }
+}

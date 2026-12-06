@@ -1,0 +1,34 @@
+{
+  "EXPECTED.json": {
+    "sha256": "3721480d098390ea1d79ca5962d3bd8768fb3f07c90e89a3953d267393f37a97",
+    "bytes": 34871
+  },
+  "INPUTS.json": {
+    "sha256": "59a1a12ce757b7e72056361c642308318e9f85d4e096a6522ae700dfc7d63305",
+    "bytes": 51936
+  },
+  "README.md": {
+    "sha256": "465ff9ef3321c5b587d1f09948d0017dc5102bf67a64e247edaa4facd8e35c75",
+    "bytes": 4611
+  },
+  "checks.py": {
+    "sha256": "195b2e523f13332d228debe2a94e03b274ec4499670d71296c2372dc184804e3",
+    "bytes": 10005
+  },
+  "inside.py": {
+    "sha256": "5e6005fb56bfc4d553abcf378d31708b3a22a922bc2e36e072fa1e5fc9ada50b",
+    "bytes": 7434
+  },
+  "observe_exec.py": {
+    "sha256": "f8f0ad711ce846f309d41b6f783948d6127ba339df257c9b498d77bb96ccd56d",
+    "bytes": 1216
+  },
+  "observer.py": {
+    "sha256": "d4ff997118db573517671fa8f83b74a772c831d857be1d5703023bc444af496e",
+    "bytes": 15053
+  },
+  "replay.py": {
+    "sha256": "f2553b3a79fa04b204d008662a139d97134187e26ce170c27845530ff0511ebe",
+    "bytes": 11904
+  }
+}

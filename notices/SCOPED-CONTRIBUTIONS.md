@@ -1,0 +1,11 @@
+# Scope of the existing notices
+
+Copyright (c) 2026 sarobinson2011. The original project-owned portions of the named 4P implementation are covered by the upstream scoped Apache License 2.0 grant. The preserved licence text and scope notice are in `4P/LICENSE` and `4P/docs/LICENSING.md`. That grant identifies its covered works and preserves third-party conditions. The exact upstream revision is `fdd0c87a41040918283648d9f90d43746f1452d1`. [Upstream scope notice](https://github.com/sarobinson2011/Speak-up-appV3/blob/fdd0c87a41040918283648d9f90d43746f1452d1/docs/LICENSING.md)
+
+Five candidate files contain identifiable portions of the upstream 4P sources. Their individual headers describe the later modifications. Under `source/runtime/payload/kit/kernel/` these files are `fixtures/construct.py` (from `v4_ingest/wire.py`), `integrated_auth/collector.py`, `large_auth/core.py`, `large_auth/message.py` and `pure_auth/controller.py`. The last four have the same paths in the upstream 4P tree. The historical reconstruction checks every original file digest after removing just its candidate header. The historical changes and any other contributions require their own applicable rights.
+
+Copyright (c) 2026 sarobinson2011. Apache License 2.0 covers sarobinson2011's original contributions in the 89-file Candidate 2 fixture under `kit/fixtures/CONDITIONAL-NATIVE/`, including `manifest.json` and the original selection and assembly. The fixture manifest SHA-256 is `7f06c2c3281fbfaf378bd662c02a6a9d2bc2afd0d4045453cd84ead1511526c5` at Candidate 2 commit `6909bad9a2e5c3eebccd1c8fc1b47af4ad09d6b6`. Imported material retains its own licences and attribution. The project’s original Rust adapter contribution carries its existing MIT notice at `source/runtime/payload/notices/4G-MIT.txt`.
+
+Two test sources, `kit/kernel/tests/test_auth_crypto.py` and `kit/kernel/tests/test_pure_auth.py`, use the published Ed25519 test vectors from RFC 8032, *Edwards-Curve Digital Signature Algorithm (EdDSA)* by Simon Josefsson and Ilari Liusvaara, January 2017. [RFC 8032, section 7](https://www.rfc-editor.org/rfc/rfc8032.html#section-7)
+
+These scoped records accompany this private candidate. Additional project code, reconstruction tools, operator prose and third-party contributions are under separate review. No package-wide grant is made by this notice.

@@ -1,0 +1,285 @@
+{
+  "architecture": "x86_64-linux-gnu",
+  "files": [
+    {
+      "group": "ubuntu-base",
+      "file": "ubuntu-base-24.04.3-base-amd64.tar.gz",
+      "url": "https://cdimage.ubuntu.com/ubuntu-base/releases/24.04/release/ubuntu-base-24.04.3-base-amd64.tar.gz",
+      "sha256": "6bc2cde3930ad088b3bb46fa45279e96d25bc3810f209850ecbe4722711874f9",
+      "bytes": 29983772
+    },
+    {
+      "group": "ubuntu-index",
+      "file": "20251101.xz",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/dists/noble-updates/main/binary-amd64/Packages.xz",
+      "sha256": "9d79ddd5564c3f1f188f43804971e8d8fc8a3d8aa407bf88bb5de3a0190036cf",
+      "bytes": 1573376
+    },
+    {
+      "group": "ubuntu-index",
+      "file": "20251101-base.xz",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/dists/noble/main/binary-amd64/Packages.xz",
+      "sha256": "2a6a199e1031a5c279cb346646d594993f35b1c03dd4a82aaa0323980dd92451",
+      "bytes": 1401160
+    },
+    {
+      "group": "ubuntu-index",
+      "file": "20250915.xz",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/dists/noble-updates/main/binary-amd64/Packages.xz",
+      "sha256": "4db432c7a13968e58a66ce9e55fb9abc0a93d47ab16c64084261bf162d78451e",
+      "bytes": 1389372
+    },
+    {
+      "group": "ubuntu-package",
+      "file": "binutils-common_2.42-4ubuntu2.5_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/binutils-common_2.42-4ubuntu2.5_amd64.deb",
+      "sha256": "c069b6b9b885194344ba01b088a20b2dd151b2951fd30ee14902d91322a812d1",
+      "bytes": 239954
+    },
+    {
+      "group": "ubuntu-package",
+      "file": "binutils-x86-64-linux-gnu_2.42-4ubuntu2.5_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/binutils-x86-64-linux-gnu_2.42-4ubuntu2.5_amd64.deb",
+      "sha256": "d09ca6f3e0906eeaf2ffbdde802b8cc4f7bd7a642e814598d96db7fa47e30637",
+      "bytes": 2462026
+    },
+    {
+      "group": "ubuntu-package",
+      "file": "gcc-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/gcc-13/gcc-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04_amd64.deb",
+      "sha256": "7cd398670e8306eabc9e77202f356a3206c440bd9f3dc764680a19be01784776",
+      "bytes": 21089252
+    },
+    {
+      "group": "ubuntu-package",
+      "file": "libbinutils_2.42-4ubuntu2.5_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/libbinutils_2.42-4ubuntu2.5_amd64.deb",
+      "sha256": "57a86e1dccdf831e70cceea279c31e0c09e64d8f8a6bc671e4eb6546dd367d8d",
+      "bytes": 576508
+    },
+    {
+      "group": "ubuntu-package",
+      "file": "libc-bin_2.39-0ubuntu8.6_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/glibc/libc-bin_2.39-0ubuntu8.6_amd64.deb",
+      "sha256": "5ae592d8933493126a4c56438bfb8a2dda4e2c6727a34363d4673090f3ba2dee",
+      "bytes": 681794
+    },
+    {
+      "group": "ubuntu-package",
+      "file": "libc-dev-bin_2.39-0ubuntu8.6_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/glibc/libc-dev-bin_2.39-0ubuntu8.6_amd64.deb",
+      "sha256": "d1ce28178e676c810beee01de2698c8d0f811c6bfac2518cea2514b39ff00237",
+      "bytes": 20418
+    },
+    {
+      "group": "ubuntu-package",
+      "file": "libc6_2.39-0ubuntu8.6_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/glibc/libc6_2.39-0ubuntu8.6_amd64.deb",
+      "sha256": "cb11743530ba3ee0f943f4124b13dac50363a36842d682be65cd2beb5073c33e",
+      "bytes": 3262958
+    },
+    {
+      "group": "ubuntu-package",
+      "file": "libc6-dev_2.39-0ubuntu8.6_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/glibc/libc6-dev_2.39-0ubuntu8.6_amd64.deb",
+      "sha256": "a595353fc0dfb52872e5a61b09513ca928ea5be74b888883fda9696b7549f3ab",
+      "bytes": 2124546
+    },
+    {
+      "group": "ubuntu-package",
+      "file": "libctf-nobfd0_2.42-4ubuntu2.5_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/libctf-nobfd0_2.42-4ubuntu2.5_amd64.deb",
+      "sha256": "61bfedf28763b9b4b04cdae9b4207bfc12c0261aa34a8292e837db5856e0d7c0",
+      "bytes": 97716
+    },
+    {
+      "group": "ubuntu-package",
+      "file": "libctf0_2.42-4ubuntu2.5_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/libctf0_2.42-4ubuntu2.5_amd64.deb",
+      "sha256": "101f802ee820545c60060bc93f5058e60989351c7e831da73946f5247cae24b1",
+      "bytes": 94486
+    },
+    {
+      "group": "ubuntu-package",
+      "file": "libgcc-13-dev_13.3.0-6ubuntu2~24.04_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/gcc-13/libgcc-13-dev_13.3.0-6ubuntu2~24.04_amd64.deb",
+      "sha256": "ea61cc40833b78517933725a7b9a1d6b9d2047785f68577ddadfd064cc193397",
+      "bytes": 2681168
+    },
+    {
+      "group": "ubuntu-package",
+      "file": "libgcc-s1_14.2.0-4ubuntu2~24.04_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/gcc-14/libgcc-s1_14.2.0-4ubuntu2~24.04_amd64.deb",
+      "sha256": "569fda5c9419b14ff5fa03ea7fba36e2bd0e54c62c4e7fd6b4a917e38c422a8d",
+      "bytes": 78552
+    },
+    {
+      "group": "ubuntu-package",
+      "file": "libgprofng0_2.42-4ubuntu2.5_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/libgprofng0_2.42-4ubuntu2.5_amd64.deb",
+      "sha256": "bad6f9da5312a5c0c13e678a2d7eadf110a6b364ce3275162750af491d26135f",
+      "bytes": 848710
+    },
+    {
+      "group": "ubuntu-package",
+      "file": "libjansson4_2.14-2build2_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/j/jansson/libjansson4_2.14-2build2_amd64.deb",
+      "sha256": "0cf79113f5d193ce9af2be2ff4b2c3b30dd4e55a0b6c47f7d28f6c849ff3aa60",
+      "bytes": 32830
+    },
+    {
+      "group": "ubuntu-package",
+      "file": "libsframe1_2.42-4ubuntu2.5_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20250915T000000Z/pool/main/b/binutils/libsframe1_2.42-4ubuntu2.5_amd64.deb",
+      "sha256": "55829d9356ce730a9df6ebeb0dca9c4bc4b439ca48936cb4b32c6bd4ed3f33e3",
+      "bytes": 15480
+    },
+    {
+      "group": "ubuntu-package",
+      "file": "libstdc++6_14.2.0-4ubuntu2~24.04_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/gcc-14/libstdc++6_14.2.0-4ubuntu2~24.04_amd64.deb",
+      "sha256": "94e22b11b7dc0e5d50b795ea7ea0bacce94ad48692f3e3a72feccb220e50d895",
+      "bytes": 791272
+    },
+    {
+      "group": "rust-component",
+      "file": "rustc-1.85.1-x86_64-unknown-linux-gnu.tar.xz",
+      "url": "https://static.rust-lang.org/dist/2025-03-18/rustc-1.85.1-x86_64-unknown-linux-gnu.tar.xz",
+      "sha256": "92a5c532b9e87912190128704e0d65825912e3b08a6ee9203c4068d6d1df62c4",
+      "bytes": 72901032
+    },
+    {
+      "group": "rust-component",
+      "file": "rust-std-1.85.1-x86_64-unknown-linux-gnu.tar.xz",
+      "url": "https://static.rust-lang.org/dist/2025-03-18/rust-std-1.85.1-x86_64-unknown-linux-gnu.tar.xz",
+      "sha256": "0aaeffba85359503f874315cd08e0ae8490275d14b41470d36d4fa57fd085916",
+      "bytes": 30609224
+    },
+    {
+      "group": "rust-component",
+      "file": "cargo-1.85.1-x86_64-unknown-linux-gnu.tar.xz",
+      "url": "https://static.rust-lang.org/dist/2025-03-18/cargo-1.85.1-x86_64-unknown-linux-gnu.tar.xz",
+      "sha256": "7373132c13e394755d15f01bda4374af59b4daef01b12a83cb3df3f3be38e289",
+      "bytes": 9177052
+    },
+    {
+      "group": "rust-manifest",
+      "file": "channel-rust-1.85.1.toml",
+      "url": "https://static.rust-lang.org/dist/channel-rust-1.85.1.toml",
+      "sha256": "1e7dae690cd12e27405a97e64704917489a27c650201bf47780a936055d67909",
+      "bytes": 881345
+    },
+    {
+      "group": "python",
+      "file": "cpython-3.12.14+20260814-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20260814/cpython-3.12.14%2B20260814-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz",
+      "sha256": "5acfa3e9ba26b51ae161c83aff278da915b590d22373a424b2ba55b8afe91fcc",
+      "bytes": 34143739
+    },
+    {
+      "group": "wheel",
+      "file": "cffi-2.0.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/78/2d/7fa73dfa841b5ac06c7b8855cfc18622132e365f5b81d02230333ff26e9e/cffi-2.0.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "sha256": "3e17ed538242334bf70832644a32a7aae3d83b57567f9fd60a26257e992b79ba",
+      "bytes": 219572
+    },
+    {
+      "group": "wheel",
+      "file": "cryptography-50.0.1-cp311-abi3-manylinux_2_34_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/85/66/6ccca4722987ddedaa7fc9c3f4708af7431f5535666c174350830888c6b7/cryptography-50.0.1-cp311-abi3-manylinux_2_34_x86_64.whl",
+      "sha256": "51afcfceb15597cf2635068e4ac9a56b2abde622edde17f37d85fd7b5306497a",
+      "bytes": 4746230
+    },
+    {
+      "group": "wheel",
+      "file": "pycparser-2.23-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/a0/e3/59cd50310fc9b59512193629e1984c1f95e5c8ae6e5d8c69532ccc65a7fe/pycparser-2.23-py3-none-any.whl",
+      "sha256": "e5c6e8d3fbad53479cab09ac03729e0a9faf2bee3db8208a550daf5af81a5934",
+      "bytes": 118140
+    },
+    {
+      "group": "ubuntu-cpp",
+      "file": "cpp-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/gcc-13/cpp-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04_amd64.deb",
+      "sha256": "595791da223beec7cbbe6b77906a7c3c1a3946ac5b406c50624d0ec272f25ce7",
+      "bytes": 10718702
+    },
+    {
+      "group": "ubuntu-cpp",
+      "file": "g++-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/gcc-13/g++-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04_amd64.deb",
+      "sha256": "1bc039e8eddd918d0bc23887ee0b9f615b8fde89bbf99552817f4fba6e079707",
+      "bytes": 12161784
+    },
+    {
+      "group": "ubuntu-cpp",
+      "file": "libgmp10_6.3.0+dfsg-2ubuntu6.1_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/gmp/libgmp10_6.3.0+dfsg-2ubuntu6.1_amd64.deb",
+      "sha256": "285f8a505dfa8e1b33f357a9d8d3477ad35bf18c0b34771a6df4c25923f3ae0d",
+      "bytes": 253460
+    },
+    {
+      "group": "ubuntu-cpp",
+      "file": "libisl23_0.26-3build1.1_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/i/isl/libisl23_0.26-3build1.1_amd64.deb",
+      "sha256": "4e040926e50fb961fae9bf95660189d468336a4a17bc321872c434fc8f777e7f",
+      "bytes": 679812
+    },
+    {
+      "group": "ubuntu-cpp",
+      "file": "libmpc3_1.3.1-1build1.1_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/m/mpclib3/libmpc3_1.3.1-1build1.1_amd64.deb",
+      "sha256": "cebe6098bb3d66fdacac9dc6fe406a651216d9c00f27c3f9c159d15d96cdf864",
+      "bytes": 54636
+    },
+    {
+      "group": "ubuntu-cpp",
+      "file": "libmpfr6_4.2.1-1build1.1_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/m/mpfr4/libmpfr6_4.2.1-1build1.1_amd64.deb",
+      "sha256": "aebc1c8b69a1f98bb43dfc268daecd181116dbf40b13ee4e822eb4bdd52b493a",
+      "bytes": 353020
+    },
+    {
+      "group": "ubuntu-cpp",
+      "file": "libssl-dev_3.0.13-0ubuntu3.6_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/o/openssl/libssl-dev_3.0.13-0ubuntu3.6_amd64.deb",
+      "sha256": "0534baee14fe003961b9ab9be3ec2bfec550248ba5c76540c39c8d084e236b1b",
+      "bytes": 2407976
+    },
+    {
+      "group": "ubuntu-cpp",
+      "file": "libssl3t64_3.0.13-0ubuntu3.6_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/o/openssl/libssl3t64_3.0.13-0ubuntu3.6_amd64.deb",
+      "sha256": "a6059538ad654c2eeb398445d832b8cc803f44f5c4199aa20eef2fc7dcac8bc8",
+      "bytes": 1940250
+    },
+    {
+      "group": "ubuntu-cpp",
+      "file": "libstdc++-13-dev_13.3.0-6ubuntu2~24.04_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/g/gcc-13/libstdc++-13-dev_13.3.0-6ubuntu2~24.04_amd64.deb",
+      "sha256": "36823aa43f8ecf5e0d6848b4a4c174c83356178901c268b24647737b0c0e4fd7",
+      "bytes": 2419924
+    },
+    {
+      "group": "ubuntu-cpp",
+      "file": "libzstd1_1.5.5+dfsg2-2build1.1_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/libz/libzstd/libzstd1_1.5.5+dfsg2-2build1.1_amd64.deb",
+      "sha256": "dfcf25061e07aad7efd3f4f880ba5ad4d4d09ebe7fc8cc77ab6b8a161d6d4727",
+      "bytes": 299472
+    },
+    {
+      "group": "ubuntu-cpp",
+      "file": "linux-libc-dev_6.8.0-87.88_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/l/linux/linux-libc-dev_6.8.0-87.88_amd64.deb",
+      "sha256": "e91075e3ef9178aa6c1c2bdaf02db1abd48aecf4a989989bedc0983c0ee3e3af",
+      "bytes": 1931300
+    },
+    {
+      "group": "ubuntu-cpp",
+      "file": "zlib1g_1.3.dfsg-3.1ubuntu2.1_amd64.deb",
+      "url": "https://snapshot.ubuntu.com/ubuntu/20251101T000000Z/pool/main/z/zlib/zlib1g_1.3.dfsg-3.1ubuntu2.1_amd64.deb",
+      "sha256": "7074b6a2f6367a10d280c00a1cb02e74277709180bab4f2491a2f355ab2d6c20",
+      "bytes": 62850
+    }
+  ]
+}

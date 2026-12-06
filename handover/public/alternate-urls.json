@@ -1,0 +1,16 @@
+{
+  "libssl3t64_3.0.13-0ubuntu3.6_amd64.deb": [
+    "https://launchpad.net/ubuntu/+archive/primary/+files/libssl3t64_3.0.13-0ubuntu3.6_amd64.deb",
+    "https://snapshot.ubuntu.com/ubuntu/20251015T000000Z/pool/main/o/openssl/libssl3t64_3.0.13-0ubuntu3.6_amd64.deb",
+    "https://snapshot.ubuntu.com/ubuntu/20251110T000000Z/pool/main/o/openssl/libssl3t64_3.0.13-0ubuntu3.6_amd64.deb"
+  ],
+  "libstdc++-13-dev_13.3.0-6ubuntu2~24.04_amd64.deb": [
+    "https://launchpad.net/ubuntu/+archive/primary/+files/libstdc%2B%2B-13-dev_13.3.0-6ubuntu2~24.04_amd64.deb",
+    "https://snapshot.ubuntu.com/ubuntu/20251015T000000Z/pool/main/g/gcc-13/libstdc++-13-dev_13.3.0-6ubuntu2~24.04_amd64.deb",
+    "https://snapshot.ubuntu.com/ubuntu/20251110T000000Z/pool/main/g/gcc-13/libstdc++-13-dev_13.3.0-6ubuntu2~24.04_amd64.deb"
+  ],
+  "zlib1g_1.3.dfsg-3.1ubuntu2.1_amd64.deb": [
+    "https://snapshot.ubuntu.com/ubuntu/20251015T000000Z/pool/main/z/zlib/zlib1g_1.3.dfsg-3.1ubuntu2.1_amd64.deb",
+    "https://snapshot.ubuntu.com/ubuntu/20251110T000000Z/pool/main/z/zlib/zlib1g_1.3.dfsg-3.1ubuntu2.1_amd64.deb"
+  ]
+}
